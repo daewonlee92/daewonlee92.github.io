@@ -13,7 +13,7 @@ toc-title: "On this page"
    ::: {.paper-meta}
    with D. Kim
 
-   To appear in Taiwanese J. Math. [arXiv:2604.05369](https://arxiv.org/abs/2604.05369)
+   To appear in Taiwanese J. Math. [Journal](https://doi.org/10.11650/tjm/261001) [arXiv:2604.05369](https://arxiv.org/abs/2604.05369)
    :::
 
 2. A valuative approach to the anticanonical minimal model program
@@ -71,7 +71,7 @@ toc-title: "On this page"
    ::: {.paper-meta}
    with M. Nagaoka and M. Sawahara
 
-   [arXiv:2611.12341](https://arxiv.org/abs/2611.12341)
+   submitted. [arXiv:2611.12341](https://arxiv.org/abs/2611.12341)
    :::
 
 2. Admissible extremal rays and the anticanonical minimal model program
