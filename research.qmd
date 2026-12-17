@@ -8,7 +8,15 @@ toc-title: "On this page"
 
 ::: {.paper-list}
 
-1. Structure of the anticanonical minimal model program for potentially klt pairs
+1. Coupled pklt tuples and varieties of pklt type
+
+   ::: {.paper-meta}
+   with D. Kim
+
+   To appear in Pure Appl. Math. Q. [arXiv:2609.11107](https://arxiv.org/abs/2609.11107)
+   :::
+
+2. Structure of the anticanonical minimal model program for potentially klt pairs
 
    ::: {.paper-meta}
    with D. Kim
@@ -16,7 +24,7 @@ toc-title: "On this page"
    To appear in Taiwanese J. Math. [Journal](https://doi.org/10.11650/tjm/261001) [arXiv:2604.05369](https://arxiv.org/abs/2604.05369)
    :::
 
-2. A valuative approach to the anticanonical minimal model program
+3. A valuative approach to the anticanonical minimal model program
 
    ::: {.paper-meta}
    with S. Choi, S. Jang and D. Kim
@@ -24,7 +32,7 @@ toc-title: "On this page"
    Adv. Math. 505 (2026), 111307. [Journal](https://doi.org/10.1016/j.aim.2026.111307)
    :::
 
-3. K-stability of del Pezzo surfaces with a single quotient singularity
+4. K-stability of del Pezzo surfaces with a single quotient singularity
 
    ::: {.paper-meta}
    with I.-K. Kim
@@ -32,7 +40,7 @@ toc-title: "On this page"
    J. Lond. Math. Soc. volume 114, issue 3 (2026): e70687. [Journal](https://doi.org/10.1112/jlms.70687)
    :::
 
-4. Cylinders in Du Val del Pezzo surfaces of degree one with Picard rank two
+5. Cylinders in Du Val del Pezzo surfaces of degree one with Picard rank two
 
    ::: {.paper-meta}
    with J. Kim and M. Sawahara
@@ -40,7 +48,7 @@ toc-title: "On this page"
    EMS Surv. Math. Sci. (2026), published online first. [Journal](https://doi.org/10.4171/EMSS/132) [arXiv:2512.01285](https://arxiv.org/abs/2512.01285)
    :::
 
-5. On minimal model program and Zariski decomposition of potential triples
+6. On minimal model program and Zariski decomposition of potential triples
 
    ::: {.paper-meta}
    with S. Choi and S. Jang
@@ -48,13 +56,13 @@ toc-title: "On this page"
    Taiwanese J. Math. vol. 29, no. 6, (2025), 1261-1274. [Journal](https://doi.org/10.11650/tjm/250406)
    :::
 
-6. Characterizations of Fano type varieties and projective spaces via absolute complexity
+7. Characterizations of Fano type varieties and projective spaces via absolute complexity
 
    ::: {.paper-meta}
    Manuscripta Math. volume 174, pages 731-747, (2024). [Journal](https://doi.org/10.1007/s00229-023-01526-y)
    :::
 
-7. Classification of full exceptional collections on smooth toric Fano varieties with Picard rank two
+8. Classification of full exceptional collections on smooth toric Fano varieties with Picard rank two
 
    ::: {.paper-meta}
    Adv. Geom. vol. 23, no. 1, (2023), 25-49. [Journal](https://doi.org/10.1515/advgeom-2022-0025)
@@ -96,15 +104,7 @@ toc-title: "On this page"
    submitted. [arXiv:2609.17103](https://arxiv.org/abs/2609.17103)
    :::
 
-5. Coupled Pklt Tuples and Varieties of Pklt Type
-
-   ::: {.paper-meta}
-   with D. Kim
-
-   submitted. [arXiv:2609.11107](https://arxiv.org/abs/2609.11107)
-   :::
-
-6. Hilbert schemes of low-degree rational curves on a prime Fano threefold of degree 22
+5. Hilbert schemes of low-degree rational curves on a prime Fano threefold of degree 22
 
    ::: {.paper-meta}
    with K. Chung
@@ -112,7 +112,7 @@ toc-title: "On this page"
    submitted. [arXiv:2609.08176](https://arxiv.org/abs/2609.08176)
    :::
 
-7. Flexibility of affine cones over blow-ups of weighted projective planes
+6. Flexibility of affine cones over blow-ups of weighted projective planes
 
    ::: {.paper-meta}
    with I.-K. Kim and M. Sawahara
@@ -120,7 +120,7 @@ toc-title: "On this page"
    submitted. [arXiv:2609.02500](https://arxiv.org/abs/2609.02500)
    :::
 
-8. On quasi-monomiality of the α- and δ-invariants
+7. On quasi-monomiality of the α- and δ-invariants
 
    ::: {.paper-meta}
    with D. Kim
@@ -128,7 +128,7 @@ toc-title: "On this page"
    submitted. [arXiv:2604.18465v3](https://arxiv.org/abs/2604.18465v3)
    :::
 
-9. Cylindricity of weighted singular del Pezzo surfaces over fields of characteristic zero
+8. Cylindricity of weighted singular del Pezzo surfaces over fields of characteristic zero
 
    ::: {.paper-meta}
    with I.-K. Kim and M. Sawahara
@@ -136,15 +136,15 @@ toc-title: "On this page"
    submitted. [arXiv:2512.20134](https://arxiv.org/abs/2512.20134)
    :::
 
-10. Minimal model program on the generic fiber of log Calabi-Yau type fibration
+9. Minimal model program on the generic fiber of log Calabi-Yau type fibration
 
-    ::: {.paper-meta}
-    with D. Kim
+   ::: {.paper-meta}
+   with D. Kim
 
-    submitted. [arXiv:2512.02429](https://arxiv.org/abs/2512.02429)
-    :::
+   submitted. [arXiv:2512.02429](https://arxiv.org/abs/2512.02429)
+   :::
 
-11. Anticanonical divisor with good asymptotic base loci
+10. Anticanonical divisor with good asymptotic base loci
 
     ::: {.paper-meta}
     with S. Choi and S. Jang
